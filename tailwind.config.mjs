@@ -24,7 +24,7 @@ export default {
       {
         rampmaster: {
           "primary": "#2791A6", // Turquesa como primario para CTAs (Accesibilidad)
-          "primary-content": "#ffffff",
+          "primary-content": "#0D0D0D", // Negro corporativo sobre turquesa (5,3:1); blanco solo llega a 3,7:1
           "secondary": "#FFC000", // Amarillo decorativo
           "secondary-content": "#0D0D0D",
           "accent": "#78A300",
@@ -38,7 +38,7 @@ export default {
         },
         "rampmaster-dark": {
           "primary": "#2791A6",
-          "primary-content": "#ffffff",
+          "primary-content": "#0D0D0D", // Negro corporativo sobre turquesa (5,3:1); blanco solo llega a 3,7:1
           "secondary": "#FFC000",
           "secondary-content": "#0D0D0D",
           "accent": "#78A300",
